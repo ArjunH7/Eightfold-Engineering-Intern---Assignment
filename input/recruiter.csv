@@ -1,0 +1,7 @@
+name,email,phone,current_company,title,location,skills,linkedin
+Alice Johnson,alice.johnson@email.com,+1-555-123-4567,Acme Corp,Senior Software Engineer,"San Francisco, CA","Python, Machine Learning, AWS, Docker",https://linkedin.com/in/alicejohnson
+Bob Smith,bob.smith@gmail.com,(555) 987-6543,Beta Inc,Data Scientist,"New York, NY","Python, R, SQL, TensorFlow, Data Analysis",https://linkedin.com/in/bobsmith
+Alice Johnson,a.johnson@acme.com,555.123.4567,Acme Corp,Sr. Software Engineer,"SF, California","Python, ML, Amazon Web Services, Kubernetes",
+Charlie Brown,charlie.b@outlook.com,,Gamma LLC,Frontend Developer,"Austin, TX","JavaScript, React, TypeScript, CSS, HTML",https://linkedin.com/in/charliebrown
+,invalid-email,not-a-phone,,,,,
+Diana Prince,diana.prince@wonder.org,+44 20 7946 0958,Wayne Enterprises,Engineering Manager,"London, UK","Java, Spring Boot, Microservices, Leadership",https://linkedin.com/in/dianaprince

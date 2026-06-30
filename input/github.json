@@ -1,0 +1,111 @@
+[
+  {
+    "login": "alicejohnson",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@email.com",
+    "bio": "Senior Software Engineer | Open Source Enthusiast | ML Practitioner",
+    "location": "San Francisco, CA",
+    "blog": "https://alicejohnson.dev",
+    "html_url": "https://github.com/alicejohnson",
+    "public_repos": 42,
+    "followers": 230,
+    "repos": [
+      {
+        "name": "ml-pipeline",
+        "language": "Python",
+        "description": "End-to-end machine learning pipeline framework",
+        "stargazers_count": 156,
+        "fork": false
+      },
+      {
+        "name": "docker-utils",
+        "language": "Python",
+        "description": "Docker utility scripts and helpers",
+        "stargazers_count": 34,
+        "fork": false
+      },
+      {
+        "name": "kubernetes-configs",
+        "language": "Shell",
+        "description": "K8s deployment configurations",
+        "stargazers_count": 12,
+        "fork": false
+      },
+      {
+        "name": "react-dashboard",
+        "language": "JavaScript",
+        "description": "Interactive data visualization dashboard",
+        "stargazers_count": 89,
+        "fork": false
+      }
+    ]
+  },
+  {
+    "login": "bobsmith",
+    "name": "Bob Smith",
+    "email": "bob.smith@gmail.com",
+    "bio": "Data Scientist @ Beta Inc | PhD in Statistics",
+    "location": "New York, NY",
+    "blog": "",
+    "html_url": "https://github.com/bobsmith",
+    "public_repos": 15,
+    "followers": 87,
+    "repos": [
+      {
+        "name": "statistical-models",
+        "language": "R",
+        "description": "Collection of statistical modeling notebooks",
+        "stargazers_count": 45,
+        "fork": false
+      },
+      {
+        "name": "deep-learning-experiments",
+        "language": "Python",
+        "description": "TensorFlow and PyTorch experiments",
+        "stargazers_count": 78,
+        "fork": false
+      },
+      {
+        "name": "sql-query-optimizer",
+        "language": "Python",
+        "description": "SQL query optimization toolkit",
+        "stargazers_count": 23,
+        "fork": false
+      }
+    ]
+  },
+  {
+    "login": "charliebdev",
+    "name": "Charlie Brown",
+    "email": "charlie.b@outlook.com",
+    "bio": "Frontend Developer | React & TypeScript",
+    "location": "Austin, TX",
+    "blog": "https://charliebrown.dev",
+    "html_url": "https://github.com/charliebdev",
+    "public_repos": 28,
+    "followers": 150,
+    "repos": [
+      {
+        "name": "react-component-library",
+        "language": "TypeScript",
+        "description": "Reusable React component library with Storybook",
+        "stargazers_count": 234,
+        "fork": false
+      },
+      {
+        "name": "css-animations",
+        "language": "CSS",
+        "description": "Pure CSS animation examples",
+        "stargazers_count": 67,
+        "fork": false
+      },
+      {
+        "name": "nextjs-blog",
+        "language": "JavaScript",
+        "description": "Personal blog built with Next.js",
+        "stargazers_count": 19,
+        "fork": false
+      }
+    ]
+  }
+]

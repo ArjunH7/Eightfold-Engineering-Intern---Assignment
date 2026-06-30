@@ -1,0 +1,599 @@
+[
+  {
+    "candidate_id": "cand_f85a4bc4d465",
+    "full_name": "Alice Johnson",
+    "emails": [
+      "alice.johnson@email.com",
+      "a.johnson@acme.com"
+    ],
+    "phones": [
+      "+15551234567"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "github": "https://github.com/alicejohnson",
+      "portfolio": "https://alicejohnson.dev",
+      "linkedin": "https://linkedin.com/in/alicejohnson",
+      "other": [
+        "https://alicejohnson.dev"
+      ]
+    },
+    "headline": "Senior Software Engineer with 8 years of experience in building scalable distributed systems and machine learning pipelines.",
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "github",
+          "resume"
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "resume"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "resume"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "resume"
+        ]
+      },
+      {
+        "name": "TensorFlow",
+        "confidence": 1.0,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Distributed Systems",
+        "confidence": 1.0,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "REST APIs",
+        "confidence": 1.0,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Git",
+        "confidence": 1.0,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "CI/CD",
+        "confidence": 1.0,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Apache Kafka",
+        "confidence": 1.0,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Microservices",
+        "confidence": 1.0,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Shell",
+        "confidence": 0.6,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.6,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": "2020-01",
+        "end": null,
+        "summary": "Led development of ML inference platform serving 10M+ predictions/day; Designed microservices architecture using Python, Docker, and Kubernetes; Mentored team of 5 junior engineers"
+      },
+      {
+        "company": "StartupXYZ",
+        "title": "Software Engineer",
+        "start": "2017-06",
+        "end": "2019-12",
+        "summary": "Built real-time data processing pipeline using Apache Kafka and Python; Implemented CI/CD pipelines reducing deployment time by 60%; Developed REST APIs serving 50K requests/minute"
+      },
+      {
+        "company": "TechCo",
+        "title": "Junior Developer",
+        "start": "2015-03",
+        "end": "2017-05",
+        "summary": "Developed internal tools using Python and JavaScript; Contributed to open-source projects"
+      }
+    ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "M.S. Computer Science",
+        "field": null,
+        "end_year": 2015
+      },
+      {
+        "institution": "UC Berkeley",
+        "degree": "B.S. Computer Science",
+        "field": null,
+        "end_year": 2013
+      }
+    ],
+    "overall_confidence": 0.78,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "resume",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "resume",
+        "method": "priority"
+      },
+      {
+        "field": "location",
+        "source": "resume",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "resume",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "phones",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "github",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "resume",
+        "method": "merged"
+      },
+      {
+        "field": "experience",
+        "source": "resume",
+        "method": "priority"
+      },
+      {
+        "field": "education",
+        "source": "resume",
+        "method": "priority"
+      },
+      {
+        "field": "links",
+        "source": "github",
+        "method": "merged"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "links",
+        "source": "resume",
+        "method": "merged"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_62a76c176934",
+    "full_name": "Bob Smith",
+    "emails": [
+      "bob.smith@gmail.com"
+    ],
+    "phones": [
+      "+15559876543"
+    ],
+    "location": {
+      "city": "New York",
+      "region": "NY",
+      "country": "US"
+    },
+    "links": {
+      "github": "https://github.com/bobsmith",
+      "linkedin": "https://linkedin.com/in/bobsmith"
+    },
+    "headline": "Data Scientist",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv",
+          "github"
+        ]
+      },
+      {
+        "name": "R",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv",
+          "github"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "TensorFlow",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Data Analysis",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "overall_confidence": 0.6,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "location",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "github",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "experience",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "education",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "links",
+        "source": "github",
+        "method": "merged"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_csv",
+        "method": "merged"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_008351e15e64",
+    "full_name": "Charlie Brown",
+    "emails": [
+      "charlie.b@outlook.com"
+    ],
+    "phones": [],
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    },
+    "links": {
+      "github": "https://github.com/charliebdev",
+      "portfolio": "https://charliebrown.dev",
+      "linkedin": "https://linkedin.com/in/charliebrown"
+    },
+    "headline": "Frontend Developer",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv",
+          "github"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv",
+          "github"
+        ]
+      },
+      {
+        "name": "CSS",
+        "confidence": 0.9,
+        "sources": [
+          "recruiter_csv",
+          "github"
+        ]
+      },
+      {
+        "name": "HTML",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "overall_confidence": 0.56,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "location",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "github",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "experience",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "education",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "links",
+        "source": "github",
+        "method": "merged"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_csv",
+        "method": "merged"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_097787c4e129",
+    "full_name": "Diana Prince",
+    "emails": [
+      "diana.prince@wonder.org"
+    ],
+    "phones": [
+      "+442079460958"
+    ],
+    "location": {
+      "city": "London",
+      "region": null,
+      "country": "GB"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/dianaprince"
+    },
+    "headline": "Engineering Manager",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Java",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Spring Boot",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Microservices",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Leadership",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "overall_confidence": 0.6,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "location",
+        "source": "recruiter_csv",
+        "method": "priority"
+      },
+      {
+        "field": "years_experience",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "skills",
+        "source": "recruiter_csv",
+        "method": "merged"
+      },
+      {
+        "field": "experience",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "education",
+        "source": "unknown",
+        "method": "priority"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_csv",
+        "method": "merged"
+      }
+    ]
+  }
+]

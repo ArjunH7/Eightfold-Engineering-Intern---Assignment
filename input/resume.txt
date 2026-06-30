@@ -1,0 +1,36 @@
+RESUME — ALICE JOHNSON
+alice.johnson@email.com | +1 (555) 123-4567 | San Francisco, CA
+LinkedIn: https://linkedin.com/in/alicejohnson | GitHub: https://github.com/alicejohnson | Portfolio: https://alicejohnson.dev
+
+HEADLINE
+Senior Software Engineer with 8 years of experience in building scalable distributed systems and machine learning pipelines.
+
+EXPERIENCE
+
+Senior Software Engineer — Acme Corp
+2020-01 to Present
+- Led development of ML inference platform serving 10M+ predictions/day
+- Designed microservices architecture using Python, Docker, and Kubernetes
+- Mentored team of 5 junior engineers
+
+Software Engineer — StartupXYZ
+2017-06 to 2019-12
+- Built real-time data processing pipeline using Apache Kafka and Python
+- Implemented CI/CD pipelines reducing deployment time by 60%
+- Developed REST APIs serving 50K requests/minute
+
+Junior Developer — TechCo
+2015-03 to 2017-05
+- Developed internal tools using Python and JavaScript
+- Contributed to open-source projects
+
+EDUCATION
+
+M.S. Computer Science — Stanford University
+2013 to 2015
+
+B.S. Computer Science — UC Berkeley
+2009 to 2013
+
+SKILLS
+Python, Machine Learning, AWS, Docker, Kubernetes, TensorFlow, Distributed Systems, REST APIs, Git, CI/CD, Apache Kafka, Microservices
